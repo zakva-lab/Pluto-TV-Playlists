@@ -1816,6 +1816,11 @@
         <desc>The cast and crew of a paranormal-themed TV show have an encounter with a malevolent spirit.</desc>
         <icon src="https://images.pluto.tv/series/6979d187aa2e528402fc6083/tile_1769591176356.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660"/>
     </programme>
+    <programme channel="691e0561e32eb094b835c418" start="20261209183600 +0000" stop="20261209204500 +0000">
+        <title>The Humbling</title>
+        <desc>Following a breakdown and suicide attempt, an aging actor (Al Pacino) becomes involved with a much younger woman but soon finds that it's difficult to keep pace with her.</desc>
+        <icon src="https://images.pluto.tv/series/6940a4180c94b0607849401a/tile_1765843993378.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660"/>
+    </programme>
     <programme channel="69a9ae4d3bd16a4ed04240d7" start="20261209141900 +0000" stop="20261209160200 +0000">
         <title>Paths Of Glory</title>
         <desc>This powerful, fact-based absurdity-of-war film stars Kirk Douglas as a commanding officer who defends three scapegoats on trial for a failed offensive that occurred within the French Army in 1916.</desc>
@@ -11175,6 +11180,11 @@
         <title>Future World</title>
         <desc>A queen lays dying as her son, Prince, travels across a barren wasteland to find a near-mythical medicine to save her life. He soon finds himself in an epic battle against the Warlord and his henchmen to save the last remnants of humanity.</desc>
         <icon src="https://images.pluto.tv/series/697a51afacf7dd3dc465e679/tile_1769623984335.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660"/>
+    </programme>
+    <programme channel="691e0561e32eb094b835c418" start="20261209223200 +0000" stop="20261210002600 +0000">
+        <title>That Awkward Moment</title>
+        <desc>After making a pact to have fun and hold tight to bachelorhood, each of three friends (Zac Efron, Miles Teller, Michael B. Jordan) finds himself in a serious relationship.</desc>
+        <icon src="https://images.pluto.tv/series/693ffbc7843d41d249595288/tile_1765800907805.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660"/>
     </programme>
     <programme channel="69a9ae4d3bd16a4ed04240d7" start="20261209181800 +0000" stop="20261209200100 +0000">
         <title>Paths Of Glory</title>
@@ -28295,6 +28305,11 @@
         <title>ECHL Hockey: Florida Everblades vs Jacksonville Icemen</title>
         <desc>Watch the Florida Everblades and the Jacksonville Icemen face off live in ECHL action.</desc>
         <icon src="https://images.pluto.tv/series/6b1063c318ca5b2395cb130d/tile_1796236228689.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660"/>
+    </programme>
+    <programme channel="6a67825875fd5e3828e83703" start="20261210025959 +0000" stop="20261210060004 +0000">
+        <title>BCHL Hockey: Prince George Spruce Kings vs Coquitlam Express</title>
+        <desc>Watch the Prince George Spruce Kings and the Coquitlam Express face off live in BCHL action.</desc>
+        <icon src="https://images.pluto.tv/series/6b1737a5125829bca0666ace/tile_1796683692137.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660"/>
     </programme>
     <programme channel="6a68dd013ee9d9664278cfb6" start="20261209201400 +0000" stop="20261209225900 +0000">
         <title>NFL Game Re-Airs</title>
